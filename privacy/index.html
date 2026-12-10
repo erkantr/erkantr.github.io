@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fixed Calendar — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --card: #FFFFFF;
+      --ink: #121316;
+      --muted: #5C606B;
+      --border: #E8E4DC;
+      --accent: #E0522A;
+      --accent-soft: #FDECE7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121316;
+        --card: #1A1C21;
+        --ink: #FAF9F6;
+        --muted: #A1A6B2;
+        --border: #2B2E36;
+        --accent: #F06A42;
+        --accent-soft: rgba(240, 106, 66, 0.14);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container { max-width: 800px; margin: 0 auto; }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 26px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    h1 { font-size: 26px; font-weight: 900; letter-spacing: -0.5px; }
+    .meta { font-size: 13px; color: var(--muted); margin-top: 4px; }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 7px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .lang-btn.active { background: var(--accent); color: #FFFFFF; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 26px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 17px; font-weight: 800; margin-bottom: 10px; color: var(--ink); }
+    p { font-size: 14.5px; color: var(--muted); margin-bottom: 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 10px 20px; color: var(--muted); font-size: 14.5px; }
+    li { margin-bottom: 6px; }
+    strong { color: var(--ink); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 1.5px 6px;
+      border-radius: 5px;
+    }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .sum-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .sum-item strong { display: block; font-size: 13px; margin-bottom: 3px; }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="eyebrow">FIXED CALENDAR · ERKANTR</div>
+        <h1 id="page-title">Gizlilik Politikası</h1>
+        <div class="meta" id="page-meta">Son Güncelleme: 2026 · Paket: com.bysoftware.fixedcalendar</div>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button class="lang-btn active" id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ===================== TURKISH ===================== -->
+    <main id="content-tr">
+      <section class="card">
+        <span class="badge">Yerel Öncelikli Gizlilik Mimarisi</span>
+        <h2>1. Özet ve Veri Sorumlusu</h2>
+        <p>
+          <strong>Fixed Calendar (Uluslararası Sabit Takvim)</strong>, <strong>erkantr</strong> tarafından
+          sunulan bir Android takvim ve kişisel planlama uygulamasıdır. Bu Gizlilik Politikası ve Aydınlatma Metni; uygulamayı kullandığınızda
+          verilerin cihazınızda nasıl saklandığını, hangi üçüncü taraf hizmetlerin ne amaçla teknik veri işleyebileceğini ve yasal haklarınızı şeffaf biçimde açıklar.
+        </p>
+        <div class="summary-grid">
+          <div class="sum-item"><strong>Takvim Verileriniz</strong>Cihazınızda yerel olarak saklanır; geliştirici sunucularına veya reklam ağlarına gönderilmez.</div>
+          <div class="sum-item"><strong>Reklam Verileri</strong>Ücretsiz sürümde Google AdMob tarafından onay ve gizlilik tercihlerinize göre işlenebilir.</div>
+          <div class="sum-item"><strong>Teknik Yapılandırma</strong>Firebase Remote Config yalnızca sürüm ve uzaktan ayar kontrolü için çalışır.</div>
+          <div class="sum-item"><strong>Ödeme İşlemleri</strong>Pro abonelik/satın alımlar tamamen Google Play tarafından yürütülür.</div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Cihazda Yerel Olarak Saklanan Veriler</h2>
+        <ul>
+          <li><strong>Etkinlikler, Notlar ve 28 Günlük Rutinler:</strong> Oluşturduğunuz planlar, hatırlatıcılar ve alışkanlık kayıtları cihazınızdaki yerel Room veritabanında saklanır.</li>
+          <li><strong>Uygulama Tercihleri:</strong> Tema rengi, görünüm stili, dil, yıl başlangıcı (Ocak / Nisan), hafta başlangıcı, ay evreleri, özel ay isimleri ve resmi tatil tercihleri cihaz içi yerel tercih deposunda (DataStore / SharedPreferences) tutulur.</li>
+          <li><strong>Android Otomatik Yedekleme &amp; Manuel Yedekleme (Pro):</strong> Cihaz ayarlarınızda Android Otomatik Yedekleme etkinse, Android işletim sistemi uygun uygulama dosyalarını (yerel veritabanı ve dil tercihi dahil) kendi Google hesabınızın yedekleme altyapısına aktarabilir. Yerel tema ve Pro tercih dosyası (<code>theme_settings.preferences_pb</code>) otomatik bulut yedekleme ve cihaz aktarımından hariç tutulmuştur; Pro yetkisi Google Play üzerinden doğrulanır. Manuel yedekleme yaptığınızda dosya yalnızca sizin seçtiğiniz cihaz konumuna kaydedilir.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Üçüncü Taraf Hizmetler ve Otomatik İşlenen Veriler</h2>
+        <p>Uygulamanın ücretsiz sürümünü sunabilmek, Pro satın alımlarını doğrulamak, sürüm kontrolü yapmak ve isteğe bağlı resmi tatilleri göstermek için yalnızca aşağıdaki üçüncü taraf hizmetleri kullanılır (uygulamada ayrıca Analytics veya Crashlytics SDK'sı bulunmamaktadır):</p>
+        <ul>
+          <li>
+            <strong>Google AdMob (Reklamlar) ve Google UMP Onay Altyapısı:</strong> Ücretsiz sürümde banner, geçiş, ödüllü video ve uygulama açılış reklamları sunabilmek için Android Reklam Kimliği (<code>AD_ID</code>), IP adresi, cihaz tanımlayıcıları, uygulama/reklam etkileşimleri ve tanılama verileri Google tarafından işlenebilir. Google User Messaging Platform (UMP), kullanıcının bölgesine ve geçerli düzenlemelere göre gerekli gizlilik ve onay formlarını sunmak için kullanılır; gerekli bölgelerde kullanıcılar uygulama içi <em>Ayarlar</em> ekranından gizlilik tercihleri formunu yeniden açarak seçimlerini güncelleyebilir. Pro sürüm kullanıcılarına reklam gösterilmez.
+            (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a>)
+          </li>
+          <li>
+            <strong>Google Play Billing (Pro Abonelik &amp; Ömür Boyu Satın Alma):</strong> Tüm ödeme, abonelik ve satın alma doğrulama işlemleri doğrudan Google Play tarafından işlenir. Kredi kartı veya finansal bilgileriniz geliştirici tarafından görülmez ve saklanmaz.
+          </li>
+          <li>
+            <strong>Firebase Remote Config:</strong> Sürüm kontrolü ve uzaktan yapılandırma parametrelerini yönetmek amacıyla uygulama kurulum tanımlayıcısı (<em>Firebase Installation ID</em>) ve uygulama sürüm kodu işlenebilir.
+            (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Gizlilik</a>)
+          </li>
+          <li>
+            <strong>Nager.Date Resmi Tatil API'si (İsteğe Bağlı):</strong> "Resmi ve Dini Bayramlar" özelliği açıkken uygulama, halka açık tatil bilgilerini almak için seçili ISO ülke kodunu (ör. <code>TR</code>) ve takvim yılını gönderir ve sonucu cihaz önbelleğinde saklar. API sağlayıcısı, standart HTTP bağlantı üst verilerini (örneğin IP adresi) kendi gizlilik uygulamaları doğrultusunda işleyebilir.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Veri Paylaşımı</h2>
+        <p>
+          Kişisel verilerinizi <strong>satmıyoruz, kiralamıyoruz</strong> ve kullanıcıların takvim kayıtlarını toplayan geliştirici sunucuları işletmiyoruz.
+          Etkinlikleriniz, notlarınız ve rutinleriniz hiçbir zaman kendi sunucularımıza veya reklam ortaklarına aktarılmaz.
+          Bununla birlikte, cihazınızda Android Otomatik Yedekleme özelliği etkinse, yedeklemeye uygun uygulama verileri Android'in yedekleme hizmeti aracılığıyla
+          kendi Google hesabınıza yedeklenebilir. Ayrıca 3. bölümde açıklanan teknik veriler ilgili üçüncü taraf sağlayıcılar tarafından kendi hizmetlerini sunmak amacıyla
+          veya yürürlükteki yasal zorunluluklar gereği yetkili mercilerle paylaşılabilir.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Uygulama İzinleri</h2>
+        <p><strong>Çalışma Zamanında Kullanıcı Onayı İsteyen İzinler:</strong></p>
+        <ul>
+          <li><strong>Bildirimler (<code>POST_NOTIFICATIONS</code>):</strong> Yalnızca oluşturduğunuz etkinlik ve not hatırlatıcılarını göstermek için istenir.</li>
+        </ul>
+        <p><strong>Uygulama Manifestinde Tanımlı Sistem İzinleri:</strong></p>
+        <ul>
+          <li><strong>Tam Zamanlı Alarmlar (<code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code>):</strong> Takvim hatırlatıcılarının cihaz uyku modundayken bile tam vaktinde iletilmesini sağlar.</li>
+          <li><strong>Açılışta Çalıştırma (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Telefon yeniden başlatıldığında mevcut hatırlatıcı alarmlarınızı otomatik olarak yeniden kurar.</li>
+          <li><strong>İnternet Erişimi (<code>INTERNET</code>):</strong> Üçüncü taraf hizmetlerle (AdMob, Google Play Billing, Firebase Remote Config ve isteğe bağlı Nager.Date) iletişim için kullanılır.</li>
+          <li><strong>Reklam Kimliği (<code>AD_ID</code>):</strong> SDK yapılandırması ve kullanıcının gizlilik/onay tercihleri çerçevesinde reklam sunumu için kullanılır.</li>
+        </ul>
+        <p>Uygulama konum, rehber, kamera, mikrofon, SMS veya sistem takvimi izni <strong>talep etmez</strong>.</p>
+      </section>
+
+      <section class="card">
+        <h2>6. Veri Güvenliği</h2>
+        <p>
+          Cihazınızda yerel olarak tutulan etkinlik, not ve rutin verileriniz Android işletim sisteminin korumalı uygulama alanında (App Sandbox) izole edilir.
+          Üçüncü taraf servislerle gerçekleştirilen tüm ağ iletişimi <strong>HTTPS/TLS</strong> şifrelemesi üzerinden aktarılır.
+          Verilerinizi korumak için güncel Android güvenlik pratiklerini uygulasak da, internet üzerinden hiçbir veri aktarımının veya elektronik depolamanın %100 risksiz olduğu garanti edilemez.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Veri Saklama Süreleri ve Silme</h2>
+        <ul>
+          <li><strong>Yerel Veriler:</strong> Etkinlik, not, rutin ve tercih verileriniz yalnızca siz uygulama içinden silene, Android <em>Ayarlar &gt; Uygulamalar &gt; Fixed Calendar &gt; Verileri Temizle</em> seçeneğini kullanana veya uygulamayı kaldırana kadar cihazınızda saklanır.</li>
+          <li><strong>Kaldırma ve Yedekler:</strong> Uygulamayı kaldırmak cihazdaki yerel verileri siler; ancak daha önce oluşturulmuş Android bulut yedekleri veya manuel olarak dışa aktardığınız yedek dosyaları siz ayrıca silene kadar kendi Google hesabınızda veya cihaz depolamanızda kalmaya devam edebilir.</li>
+          <li><strong>Üçüncü Taraf Hizmet Verileri:</strong> Google AdMob, Firebase ve Google Play tarafından işlenen teknik verilerin saklama süreleri ilgili sağlayıcıların kendi veri saklama ve gizlilik politikalarına tabidir.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>8. Çocukların Gizliliği</h2>
+        <p>
+          Fixed Calendar genel kullanıma yöneliktir ve 13 yaşın altındaki (veya ilgili ülkede geçerli dijital rıza yaşının altındaki) çocuklardan bilerek kişisel veri toplamaz.
+          Bir çocuğun kişisel verisinin işlendiğini düşünüyorsanız aşağıdaki iletişim adresinden bize ulaşabilirsiniz.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>9. Yürürlükteki Yasalar Kapsamındaki Haklarınız (KVKK, GDPR ve Diğer Bölgesel Yasalar)</h2>
+        <p>
+          <strong>Türkiye (6698 sayılı KVKK Madde 10 ve 11):</strong> Veri sorumlusu <strong>erkantr</strong> tarafından;
+          teknik ve reklam verileri yalnızca uygulama içi üçüncü taraf SDK'lar aracılığıyla otomatik yollardan, (i) kişiselleştirilmiş reklamlar için <em>açık rıza</em>,
+          (ii) Pro satın alma doğrulaması için <em>sözleşmenin ifası</em> ve (iii) sürüm/güvenlik yapılandırması için <em>meşru menfaat</em> hukuki sebeplerine dayanılarak işlenebilir.
+          KVKK Madde 11 kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, işlenme amacını ve aktarıldığı üçüncü kişileri bilme, düzeltme/silme talep etme ve itiraz etme haklarına sahipsiniz.
+        </p>
+        <p>
+          <strong>Avrupa (GDPR), ABD Eyaletleri ve Diğer Bölgeler:</strong> Bulunduğunuz bölgede geçerli veri koruma yasalarına bağlı olarak kişisel verilerinize erişme,
+          düzeltme, silme ve reklam onay tercihlerinizi dilediğiniz zaman geri çekme veya değiştirme haklarına sahip olabilirsiniz.
+        </p>
+        <ul>
+          <li>Reklam tercihlerinizi cihazınızın <em>Ayarlar &gt; Google &gt; Reklamlar</em> menüsünden ve gerekli bölgelerde uygulama içi <em>Ayarlar &gt; Reklam Tercihlerini Yönet</em> seçeneğinden değiştirebilirsiniz.</li>
+          <li>Gizlilik haklarınıza ilişkin tüm talepleriniz için aşağıdaki geliştirici e-posta adresinden doğrudan ulaşabilirsiniz.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>10. Politika Güncellemeleri ve İletişim</h2>
+        <p>
+          Bu gizlilik politikası uygulama özelliklerine veya yasal düzenlemelere paralel olarak güncellenebilir; güncel sürüm her zaman bu sayfada yayınlanır.
+          Sorularınız veya veri hakları talepleriniz için bizimle iletişime geçebilirsiniz:
+        </p>
+        <p>
+          <strong>Veri Sorumlusu / Geliştirici:</strong> erkantr<br />
+          <strong>E-posta:</strong> <a href="mailto:erkannt24@gmail.com">erkannt24@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <main id="content-en" class="hidden">
+      <section class="card">
+        <span class="badge">Local-First Privacy Architecture</span>
+        <h2>1. Overview &amp; Data Controller</h2>
+        <p>
+          <strong>Fixed Calendar (International Fixed Calendar)</strong> is an Android calendar and personal planning application
+          provided by <strong>erkantr</strong>. This Privacy Policy transparently explains how your data is stored on your device,
+          which third-party services may process technical data, and what rights you have.
+        </p>
+        <div class="summary-grid">
+          <div class="sum-item"><strong>Your Calendar Data</strong>Stored locally on your device; never transmitted to developer servers or ad networks.</div>
+          <div class="sum-item"><strong>Advertising Data</strong>Processed by Google AdMob in the free tier based on your consent &amp; privacy choices.</div>
+          <div class="sum-item"><strong>Technical Config</strong>Firebase Remote Config handles version checks and remote configuration only.</div>
+          <div class="sum-item"><strong>Payments</strong>Pro subscriptions and purchases are handled strictly by Google Play.</div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <ul>
+          <li><strong>Events, Notes &amp; 28-Day Habits:</strong> Plans, reminders, and habit logs are stored in the local Room database on your device.</li>
+          <li><strong>App Preferences:</strong> Theme palette, style, language, year start (January / April), week start, moon phases, custom month names, and holiday settings are saved locally (DataStore / SharedPreferences).</li>
+          <li><strong>Android Auto Backup &amp; Manual Backup (Pro):</strong> If Android Auto Backup is enabled in your device settings, Android may back up eligible app data (including the local database and language preference) to your own Google account backup service. The local theme/Pro preference DataStore (<code>theme_settings.preferences_pb</code>) is excluded from cloud backup and device transfer; Pro status is verified via Google Play. When you create a manual backup, the file is saved strictly to the device location you choose.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Third-Party Services &amp; Automatically Processed Data</h2>
+        <p>To support the free version, verify Pro purchases, check for updates, and optionally show public holidays, the app integrates only the following third-party services (no separate Analytics or Crashlytics SDK is included):</p>
+        <ul>
+          <li>
+            <strong>Google AdMob &amp; Google UMP Consent Platform:</strong> In the free version, Google may process the Android Advertising ID (<code>AD_ID</code>), IP address, device identifiers, app and ad interactions, and diagnostic data to display banner, interstitial, rewarded video, and app-open ads. Google User Messaging Platform (UMP) is used to present applicable privacy and consent messages based on your region and regulatory requirements. Where required, you can access the privacy options form inside app <em>Settings</em> to review or modify your choices. Pro users see zero ads.
+            (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>)
+          </li>
+          <li>
+            <strong>Google Play Billing (Pro Subscriptions &amp; Lifetime Purchase):</strong> All payment transactions and entitlement checks are handled directly by Google Play. We never access or store your payment card details.
+          </li>
+          <li>
+            <strong>Firebase Remote Config:</strong> May process an app installation identifier (<em>Firebase Installation ID</em>) and app version code solely to check for updates and manage remote configuration parameters.
+            (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a>)
+          </li>
+          <li>
+            <strong>Nager.Date Public Holiday API (Optional):</strong> When National &amp; Religious Holidays are enabled, the app sends the selected ISO country code (e.g., <code>US</code>, <code>TR</code>) and calendar year to retrieve public holiday information and caches the result locally. The API provider may also process standard connection metadata, such as IP addresses, according to its own privacy practices.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Data Sharing</h2>
+        <p>
+          We do <strong>not</strong> sell or rent your personal data, and we do not operate developer servers that collect your calendar entries.
+          Your events, notes, and habits are never transmitted to our own servers or advertising partners.
+          However, if Android Auto Backup is enabled on your device, eligible app data may be backed up to your Google account through Android's backup service.
+          Third-party providers described in Section 3 may also process the specified technical data to deliver their respective services, or where disclosure is required by applicable law.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Device Permissions</h2>
+        <p><strong>Runtime Permission (Prompted to User):</strong></p>
+        <ul>
+          <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Requested strictly to deliver reminders you schedule.</li>
+        </ul>
+        <p><strong>Manifest-Declared System Permissions:</strong></p>
+        <ul>
+          <li><strong>Exact Alarms (<code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code>):</strong> Ensures calendar reminders fire on time even during device Doze mode.</li>
+          <li><strong>Run at Startup (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Automatically restores scheduled reminders after a device reboot.</li>
+          <li><strong>Internet Access (<code>INTERNET</code>):</strong> Used for third-party service communication (AdMob, Google Play Billing, Firebase Remote Config, and optional Nager.Date).</li>
+          <li><strong>Advertising ID (<code>AD_ID</code>):</strong> Used for advertising-related identification, subject to applicable SDK configuration and user privacy choices.</li>
+        </ul>
+        <p>Fixed Calendar does <strong>not</strong> request access to your location, contacts, camera, microphone, SMS, or system calendar.</p>
+      </section>
+
+      <section class="card">
+        <h2>6. Data Security</h2>
+        <p>
+          Your local calendar database and preferences are isolated within Android's protected application sandbox.
+          All network communication with third-party services is encrypted in transit using <strong>HTTPS/TLS</strong>.
+          While we follow modern Android security best practices, no method of electronic storage or transmission over the internet can be guaranteed 100% secure.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Data Retention &amp; Deletion</h2>
+        <ul>
+          <li><strong>Local Data:</strong> Your events, notes, habits, and preferences remain on your device only until you delete them in the app, clear app data via Android <em>Settings &gt; Apps &gt; Fixed Calendar &gt; Clear Storage</em>, or uninstall the app.</li>
+          <li><strong>Uninstallation &amp; Backups:</strong> Uninstalling the app removes its local data from the device, but previously created Android cloud backups or manually exported backup files may remain available in your Google account or device storage until separately deleted.</li>
+          <li><strong>Third-Party Data:</strong> Technical data processed by Google AdMob, Firebase, and Google Play is retained according to each provider's respective data retention and privacy policies.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>8. Children's Privacy</h2>
+        <p>
+          Fixed Calendar is intended for general audiences and does not knowingly collect personal information from children under 13
+          (or the applicable minimum digital consent age in your jurisdiction). If you believe a child's data has been processed, please contact us below.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>9. Your Rights Under Applicable Laws</h2>
+        <p>
+          Depending on your country or region (including GDPR in the EEA/UK, Law No. 6698 KVKK Articles 10 &amp; 11 in Turkey, and applicable US state or other regional privacy laws),
+          you may have the right to request access to, correction of, or deletion of personal data, learn the purposes and legal bases of processing
+          (explicit consent for personalized ads, contract performance for billing verification, and legitimate interest for app configuration), and withdraw or modify advertising consent at any time.
+        </p>
+        <ul>
+          <li>You can manage ad personalization via Android <em>Settings &gt; Google &gt; Ads</em>, and where required via <em>Settings &gt; Manage Ad Preferences</em> inside the app.</li>
+          <li>For any privacy rights requests, please contact the developer directly using the email address below.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>10. Policy Updates &amp; Contact</h2>
+        <p>
+          We may update this Privacy Policy periodically as the app evolves or legal requirements change; the latest version is always published on this page.
+          If you have questions or privacy requests, please contact:
+        </p>
+        <p>
+          <strong>Data Controller / Developer:</strong> erkantr<br />
+          <strong>Email:</strong> <a href="mailto:erkannt24@gmail.com">erkannt24@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 erkantr · Fixed Calendar (International Fixed Calendar)
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isTr = lang === 'tr';
+      document.documentElement.lang = lang;
+      document.getElementById('content-tr').classList.toggle('hidden', !isTr);
+      document.getElementById('content-en').classList.toggle('hidden', isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('page-title').textContent = isTr ? 'Gizlilik Politikası' : 'Privacy Policy';
+      document.getElementById('page-meta').textContent = isTr
+        ? 'Son Güncelleme: 2026 · Paket: com.bysoftware.fixedcalendar'
+        : 'Last Updated: 2026 · Package: com.bysoftware.fixedcalendar';
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
